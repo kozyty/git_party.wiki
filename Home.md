@@ -1,1 +1,1 @@
-Welcome to the git_party wiki!
+- [もくじ](https://github.com/kozyty/git_party/wiki/index)
